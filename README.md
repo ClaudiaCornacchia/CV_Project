@@ -4,8 +4,7 @@
 ![Python](https://img.shields.io/badge/Language-Python-3776AB?logo=python&logoColor=white)
 ![CLIP](https://img.shields.io/badge/Model-CLIP-blueviolet)
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ClaudiaCornacchia/CV_Project/blob/main/CV_Project_Claudia_Cornacchia_1986434.ipynb)
-
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ClaudiaCornacchia/Mitigating-Bias-in-Vision-Language-Models/blob/main/Project.ipynb)  
 **Author:** Claudia Cornacchia   
 
 ## Overview
@@ -15,7 +14,7 @@ This project addresses intersectional bias (for **gender** and **ethnicity**) in
  
 The results demonstrate that Inference-Time Ablation is the superior method, it effectively blinds the model to protected attributes, achieving near zero representation bias, and good classification and retrieval fairness, without compromising the model’s pre-trained knowledge.    
 
-> **Note:** Consult the [project notebook](./CV_Project_Claudia_Cornacchia_1986434.ipynb) for detailed documentation on the used datasets, evaluation strategy, and debiasing logic.   
+> **Note:** Consult the [project notebook](./Project.ipynb) for detailed documentation on the used datasets, evaluation strategy, and debiasing logic.   
 
 ##  Project Structure
 ### 1. Data and Setup
